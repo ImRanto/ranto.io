@@ -14,7 +14,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>;
 }): Promise<Metadata> {
   const { locale } = await params;
-  const baseUrl = "https://ranto-rafalimanana.vercel.app";
+  const baseUrl = "https://ranto.is-a.dev";
 
   const isFr = locale === "fr";
   const title = isFr
@@ -109,13 +109,13 @@ export default async function RootLayout({
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://ranto-rafalimanana.vercel.app/#person",
+        "@id": "https://ranto.is-a.dev/#person",
         "name": "RAFALIMANANA Ranto Handraina",
         "alternateName": ["RAFALIMANANA Ranto H.", "Ranto Handraina"],
         "jobTitle": "Développeur Full-Stack Web & Mobile",
         "description": "Développeur Full-Stack Web & Mobile spécialisé en React, Next.js, Java Spring Boot, TypeScript et PostgreSQL.",
-        "url": "https://ranto-rafalimanana.vercel.app",
-        "image": "https://ranto-rafalimanana.vercel.app/ranto.jpg",
+        "url": "https://ranto.is-a.dev",
+        "image": "https://ranto.is-a.dev/ranto.jpg",
         "email": "mailto:hei.ranto.2@gmail.com",
         "address": {
           "@type": "PostalAddress",
@@ -147,22 +147,22 @@ export default async function RootLayout({
       },
       {
         "@type": "WebSite",
-        "@id": "https://ranto-rafalimanana.vercel.app/#website",
-        "url": "https://ranto-rafalimanana.vercel.app",
+        "@id": "https://ranto.is-a.dev/#website",
+        "url": "https://ranto.is-a.dev",
         "name": "RAFALIMANANA Ranto H. - Portfolio",
         "description": "Portfolio professionnel de RAFALIMANANA Ranto Handraina",
         "publisher": {
-          "@id": "https://ranto-rafalimanana.vercel.app/#person"
+          "@id": "https://ranto.is-a.dev/#person"
         },
         "inLanguage": ["fr", "en"]
       },
       {
         "@type": "ProfilePage",
-        "@id": "https://ranto-rafalimanana.vercel.app/#profilepage",
-        "url": "https://ranto-rafalimanana.vercel.app",
+        "@id": "https://ranto.is-a.dev/#profilepage",
+        "url": "https://ranto.is-a.dev",
         "name": "RAFALIMANANA Ranto H. | Développeur Full-Stack",
         "mainEntity": {
-          "@id": "https://ranto-rafalimanana.vercel.app/#person"
+          "@id": "https://ranto.is-a.dev/#person"
         }
       }
     ]

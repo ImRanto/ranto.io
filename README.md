@@ -2,7 +2,7 @@
 
 Bienvenue sur le dépôt de mon portfolio professionnel. Une plateforme web moderne, performante et entièrement responsive conçue pour présenter mes projets, mes compétences et mon parcours de développeur.
 
-> **Lien déployé :** [ranto-io](https://ranto-io.vercel.app/)
+> **Lien déployé :** [ranto.is-a.dev](https://ranto.is-a.dev/)
 
 ---
 

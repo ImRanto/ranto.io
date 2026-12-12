@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://ranto-rafalimanana.vercel.app";
+  const baseUrl = "https://ranto.is-a.dev";
   const locales = ["fr", "en"];
   const pages = ["", "/cv"];
 
