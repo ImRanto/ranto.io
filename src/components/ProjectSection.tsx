@@ -19,6 +19,10 @@ import {
   BadgeCheck,
   ChevronLeft,
   ChevronRight,
+  KeyRound,
+  FileText,
+  Wallet,
+  LayoutDashboard,
 } from "lucide-react";
 
 type Project = {
@@ -28,6 +32,7 @@ type Project = {
   image: string;
   tags: string[];
   category: "frontend" | "backend" | "fullstack" | "data" | "mobile" | "all";
+  categories?: Array<"frontend" | "backend" | "fullstack" | "data" | "mobile" | "all">;
   liveUrl: string;
   githubUrl: string;
   isMobile?: boolean;
@@ -35,6 +40,24 @@ type Project = {
 };
 
 const projects: Project[] = [
+  {
+    id: 8,
+    titleKey: "items.netservice.title",
+    descriptionKey: "items.netservice.description",
+    image: "https://i.postimg.cc/Y0Ps9vjv/NS-(2).jpg",
+    tags: ["React Native", "Next.js", "Node.js", "Express", "PostgreSQL", "WebSocket"],
+    category: "mobile",
+    categories: ["mobile", "fullstack"],
+    liveUrl: "https://netserviceapp.com",
+    githubUrl: "#",
+    isMobile: true,
+    mobileScreenshots: [
+      "https://i.postimg.cc/NFKdWQbh/Apercu-APK-1.jpg",
+      "https://i.postimg.cc/Bn9mV9KN/Apercu-APK-2.jpg",
+      "https://i.postimg.cc/GmFX07PG/Apercu-APK-3.jpg",
+      "https://i.postimg.cc/9MMb7c6q/Apercu-APK-4.jpg",
+    ],
+  },
   {
     id: 2,
     titleKey: "items.ia.title",
@@ -84,23 +107,6 @@ const projects: Project[] = [
     category: "fullstack",
     liveUrl: "https://skanova.vercel.app",
     githubUrl: "https://github.com/ImRanto/Skanova-web",
-  },
-  {
-    id: 8,
-    titleKey: "items.netservice.title",
-    descriptionKey: "items.netservice.description",
-    image: "https://i.postimg.cc/Y0Ps9vjv/NS-(2).jpg",
-    tags: ["React Native", "Next.js", "Node.js", "Express", "PostgreSQL", "WebSocket"],
-    category: "mobile",
-    liveUrl: "https://netserviceapp.com",
-    githubUrl: "#",
-    isMobile: true,
-    mobileScreenshots: [
-      "https://i.postimg.cc/NFKdWQbh/Apercu-APK-1.jpg",
-      "https://i.postimg.cc/Bn9mV9KN/Apercu-APK-2.jpg",
-      "https://i.postimg.cc/GmFX07PG/Apercu-APK-3.jpg",
-      "https://i.postimg.cc/9MMb7c6q/Apercu-APK-4.jpg",
-    ],
   },
   {
     id: 9,
@@ -174,6 +180,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
         gradient: "from-[#0056b3] via-[#0056b3] to-[#00b894]",
         selector: "bg-white text-[#0056b3] shadow-sm",
         placeholderTop: "bg-gradient-to-br from-[#0056b3] to-[#00b894]",
+        featureHover: "hover:border-[#0056b3]/30 dark:hover:border-[#5aa6ff]/40",
       }
     : {
         badge: "border-red-200 dark:border-red-900/60 bg-red-50 dark:bg-red-950/30 text-red-500 dark:text-red-400",
@@ -184,6 +191,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
         gradient: "from-red-500 via-red-500 to-rose-600",
         selector: "bg-white text-red-500 shadow-sm",
         placeholderTop: "bg-red-500",
+        featureHover: "hover:border-red-200 dark:hover:border-red-900/60",
       };
 
   const prev = () =>
@@ -195,22 +203,22 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
     project.titleKey.includes("netservice")
       ? [
           {
-            Icon: Fingerprint,
+            Icon: KeyRound,
             label: t(`${projectRoot}.features.dashboard.label`),
             sub: t(`${projectRoot}.features.dashboard.sub`),
           },
           {
-            Icon: ShieldCheck,
+            Icon: FileText,
             label: t(`${projectRoot}.features.services.label`),
             sub: t(`${projectRoot}.features.services.sub`),
           },
           {
-            Icon: BarChart3,
+            Icon: Wallet,
             label: t(`${projectRoot}.features.analytics.label`),
             sub: t(`${projectRoot}.features.analytics.sub`),
           },
           {
-            Icon: BadgeCheck,
+            Icon: LayoutDashboard,
             label: t(`${projectRoot}.features.followup.label`),
             sub: t(`${projectRoot}.features.followup.sub`),
           },
@@ -261,7 +269,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
           {/* Badge */}
           <div className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-full border text-[10px] font-bold tracking-widest uppercase mb-6 ${accent.badge}`}>
             <Smartphone size={11} strokeWidth={2.5} />
-            <span>{t("mobileAppBadge")}</span>
+            <span>{isNetService ? t("webMobileFounderBadge") : t("mobileAppBadge")}</span>
           </div>
 
           {/* Title */}
@@ -272,7 +280,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
             {t(`${projectRoot}.subtitle`) || t("mobileAppSubtitle")}
           </p>
 
-          <p className="text-sm leading-relaxed text-slate-500 dark:text-slate-400 mb-8 max-w-sm">
+          <p className="text-sm leading-relaxed text-slate-500 dark:text-slate-400 mb-8 max-w-lg">
             {t(project.descriptionKey)}
           </p>
 
@@ -281,7 +289,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
             {featureSet.map(({ Icon, label, sub }) => (
               <div
                 key={label}
-                className="flex items-start gap-3 rounded-2xl border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40 px-4 py-3 transition-colors hover:border-red-200 dark:hover:border-red-900/60"
+                className={`flex items-start gap-3 rounded-2xl border border-slate-100 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/40 px-4 py-3 transition-colors ${accent.featureHover}`}
               >
                 <div className={`mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-xl ${accent.iconWrap}`}>
                   <Icon size={14} className={accent.icon} strokeWidth={2} />
@@ -472,8 +480,8 @@ const RegularProjectCard = ({ project, t }: { project: Project; t: (key: string)
         fill
         className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent p-5 flex items-end opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-        <div className="flex w-full gap-2.5 translate-y-3 group-hover:translate-y-0 transition-transform duration-300">
+      <div className="hidden lg:flex absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent p-5 items-end opacity-0 group-hover:opacity-100 [@media(hover:none)]:opacity-100 transition-opacity duration-300">
+        <div className="flex w-full gap-2.5 translate-y-3 group-hover:translate-y-0 [@media(hover:none)]:translate-y-0 transition-transform duration-300">
           {project.liveUrl !== "#" && (
             <Button
               size="sm"
@@ -517,7 +525,7 @@ const RegularProjectCard = ({ project, t }: { project: Project; t: (key: string)
         <Layers size={14} className="mt-0.5 shrink-0 text-slate-300 dark:text-slate-600" />
       </div>
 
-      <p className="mb-5 text-sm leading-relaxed text-slate-500 dark:text-slate-400 line-clamp-2">
+      <p className="mb-5 text-sm leading-relaxed text-slate-500 dark:text-slate-400">
         {t(project.descriptionKey)}
       </p>
 
@@ -531,6 +539,40 @@ const RegularProjectCard = ({ project, t }: { project: Project; t: (key: string)
           </span>
         ))}
       </div>
+
+      {/* Always visible actions on mobile & tablet */}
+      <div className="flex lg:hidden items-center gap-2.5 pt-4 mt-4 border-t border-slate-100 dark:border-slate-800">
+        {project.liveUrl !== "#" && (
+          <Button
+            size="sm"
+            className="flex-1 rounded-xl bg-cyan-500 font-bold text-white hover:bg-cyan-600 text-xs"
+            asChild
+          >
+            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+              <ExternalLink className="mr-1.5 h-3.5 w-3.5" />
+              {t("demo")}
+            </a>
+          </Button>
+        )}
+        {project.githubUrl !== "#" && (
+          <Button
+            size="sm"
+            variant="outline"
+            className="flex-1 rounded-xl font-bold text-xs"
+            asChild
+          >
+            <a href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+              <Github className="mr-1.5 h-3.5 w-3.5" />
+              {t("code")}
+            </a>
+          </Button>
+        )}
+        {project.liveUrl === "#" && project.githubUrl === "#" && (
+          <p className="w-full text-center text-[10px] font-bold uppercase tracking-widest text-slate-400">
+            {t("proprietary")}
+          </p>
+        )}
+      </div>
     </CardContent>
   </Card>
 );
@@ -543,10 +585,19 @@ const ProjectsSection = () => {
   const t = useTranslations("projects");
 
   const filteredProjects = projects.filter((p) =>
-    activeTab === "all" ? true : p.category === activeTab
+    activeTab === "all"
+      ? true
+      : p.categories
+        ? p.categories.includes(activeTab as Project["category"])
+        : p.category === activeTab
   );
 
-  const mobileProjects = filteredProjects.filter((p) => p.isMobile);
+  const featuredProjects = filteredProjects.filter(
+    (p) => p.isMobile && p.titleKey.includes("netservice")
+  );
+  const otherMobileProjects = filteredProjects.filter(
+    (p) => p.isMobile && !p.titleKey.includes("netservice")
+  );
   const regularProjects = filteredProjects.filter((p) => !p.isMobile);
 
   return (
@@ -588,6 +639,26 @@ const ProjectsSection = () => {
           </Tabs>
         </div>
 
+        {/* Featured project first (NET Service) */}
+        {featuredProjects.length > 0 && (
+          <div className={`${regularProjects.length > 0 || otherMobileProjects.length > 0 ? "mb-6" : ""} space-y-6`}>
+            <AnimatePresence mode="popLayout">
+              {featuredProjects.map((project) => (
+                <motion.div
+                  key={project.id}
+                  layout
+                  initial={{ opacity: 0, y: 16 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  transition={{ duration: 0.35 }}
+                >
+                  <MobileProjectCard project={project} t={t} />
+                </motion.div>
+              ))}
+            </AnimatePresence>
+          </div>
+        )}
+
         {/* Regular project grid */}
         {regularProjects.length > 0 && (
           <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -608,11 +679,11 @@ const ProjectsSection = () => {
           </div>
         )}
 
-        {/* Mobile project cards */}
-        {mobileProjects.length > 0 && (
-          <div className={`${regularProjects.length > 0 ? "mt-6" : ""} space-y-6`}>
+        {/* Other mobile project cards */}
+        {otherMobileProjects.length > 0 && (
+          <div className={`${regularProjects.length > 0 || featuredProjects.length > 0 ? "mt-6" : ""} space-y-6`}>
             <AnimatePresence mode="popLayout">
-              {mobileProjects.map((project) => (
+              {otherMobileProjects.map((project) => (
                 <motion.div
                   key={project.id}
                   layout
