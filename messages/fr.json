@@ -37,11 +37,11 @@
       },
       {
         "title": "Backend Systems",
-        "description": "APIs robustes en Node.js et Java. Expertise en microservices et sécurité."
+        "description": "APIs REST en Node.js/Express et Java/Spring Boot avec authentification JWT et temps réel via WebSocket (NET Service, Tapakila, Fidio)."
       },
       {
         "title": "Database",
-        "description": "Architecture de données optimisée avec PostgreSQL. Maîtrise de l'indexation."
+        "description": "Modélisation et requêtes PostgreSQL pour la gestion des commandes, billets QR Code et scrutins, plus pipelines de données Airflow (Météo ETL)."
       },
       {
         "title": "Core Languages",
@@ -49,7 +49,7 @@
       },
       {
         "title": "Software Architecture",
-        "description": "Conception de systèmes scalables utilisant les meilleurs design patterns."
+        "description": "Applications web et mobile cross-platform (Next.js, React Native) intégrant analyse automatisée de PDF, paiement Mobile Money et tarification dynamique (NET Service)."
       },
       {
         "title": "Creative Solutions",
@@ -84,8 +84,8 @@
   },
   "projects": {
     "badge": "Portfolio",
-    "title": "Projets",
-    "subtitle": "Réacteurs",
+    "title": "Mes",
+    "subtitle": "réalisations",
     "tabs": {
       "all": "Tous",
       "frontend": "Frontend",
@@ -264,7 +264,7 @@
   },
   "phylosophy": {
     "quote": "Le secret du changement, c'est de concentrer toute votre énergie non pas à lutter contre le passé, mais à construire le futur.",
-    "author": "Socrate",
+    "author": "Dan Millman (personnage « Socrate »)",
     "note": "Inspiration de mon architecture technique"
   },
   "footer": {
