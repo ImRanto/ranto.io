@@ -13,13 +13,13 @@
     "contact": "Contact"
   },
   "hero": {
-    "roleBadge": "Développeur Full-Stack Web & Mobile",
+    "roleBadge": "Développeur Full-Stack Web & Mobile · Jeune Entrepreneur",
     "frontendTitle": "Frontend",
     "frontendSubtitle": "React/Next.js",
     "backendTitle": "Backend",
     "backendSubtitle": "Java/Spring Boot",
     "greetingPrefix": "Bonjour, je suis",
-    "subtitle": "Je crée des produits web & mobile performants et élégants, du design à l’architecture backend.",
+    "subtitle": "Fondateur de NET Service, je conçois des produits web et mobile performants et élégants, du design à l’architecture backend.",
     "viewProjects": "Voir mes projets",
     "downloadCV": "Mon CV"
   },
@@ -28,7 +28,7 @@
     "titlePre": "Passionné par le",
     "titleHighlight": "Code",
     "titleSuffix": "& le Design.",
-    "bio": "Développeur Full-Stack, je transforme des problématiques complexes en interfaces intuitives. Mon but est de construire des produits exceptionnels.",
+    "bio": "Développeur Full-Stack Web & Mobile et jeune entrepreneur (fondateur de NET Service), je transforme des problématiques complexes en solutions numériques concrètes et intuitives.",
     "statsProjects": "Projets finis",
     "skills": [
       {
@@ -100,7 +100,7 @@
     "items": {
       "ia": {
         "title": "Assistant IA (Hackathon HIU)",
-        "description": "Lauréat HIU 2025. Agent intelligent optimisant la recherche d'emploi et l'automatisation de tâches via OpenAI."
+        "description": "Prix Coup de Cœur HIU 2025 (Front-End). Solution intelligente basée sur l'IA optimisant la recherche d'emploi et l'automatisation de tâches via OpenAI."
       },
       "tapakila": {
         "title": "Tapakila – Billetterie",
@@ -149,7 +149,7 @@
       },
       "netservice": {
         "title": "NET Service",
-        "description": "Plateforme mobile de gestion de services d’impression à Madagascar",
+        "description": "Fondateur & Développeur Full-Stack. Plateforme web et mobile d'impression et de livraison à Madagascar intégrant le paiement Mobile Money.",
         "subtitle": "Gestion des services d'impression",
         "features": {
           "dashboard": {
@@ -185,30 +185,82 @@
   "experience": {
     "small": "Mon Parcours",
     "title": "Expérience & Formation",
-    "intro": "Un aperçu de mon évolution académique et des étapes clés qui forgent mon expertise technique aujourd'hui.",
+    "intro": "Un aperçu de mon parcours professionnel, entrepreneurial et académique qui forge mon expertise en développement web et mobile.",
     "items": [
       {
-        "title": "Licence en Informatique",
-        "organization": "HEI (Haute École d'Informatique)",
-        "period": "2023 - 2026",
-        "description": "Formation approfondie en développement logiciel, algorithmes, bases de données et systèmes d'information.",
-        "highlights": ["Algorithmique", "Réseaux", "Programmation", "Bases de données"]
+        "title": "Fondateur & Développeur Full-Stack Web & Mobile",
+        "organization": "NET Service",
+        "period": "2026",
+        "description": "Création d'une plateforme web et mobile d'impression et de livraison intégrant l'authentification sécurisée par JWT, l'analyse automatisée de fichiers PDF, une tarification dynamique, le paiement Mobile Money, la gestion des commandes et un tableau de bord d'administration.",
+        "highlights": [
+          "React Native",
+          "Next.js",
+          "Node.js",
+          "PostgreSQL",
+          "Mobile Money"
+        ],
+        "type": "work"
       },
       {
-        "title": "Baccalauréat Scientifique",
+        "title": "Stagiaire Développeur Front-End (Web)",
+        "organization": "Eray Digital",
+        "period": "2026 · 5 mois",
+        "description": "Développement et intégration d'interfaces UI/UX avec React, Vite et Tailwind CSS, intégration d'API REST, conception de composants réutilisables et collaboration avec l'équipe sur des solutions web.",
+        "highlights": [
+          "React",
+          "Vite",
+          "Tailwind CSS",
+          "API REST",
+          "UI/UX"
+        ],
+        "type": "work"
+      },
+      {
+        "title": "Participant Front-End — Prix Coup de Cœur 2025",
+        "organization": "Hackathon Inter-Universitaire (HIU)",
+        "period": "2025",
+        "description": "Développement en équipe d'une solution numérique innovante basée sur l'IA, de la conception à la présentation devant un jury professionnel. Collaboration inter-métiers (développeurs, designers) sous forte contrainte de temps.",
+        "highlights": [
+          "Front-End",
+          "Prix Coup de Cœur 2025",
+          "IA",
+          "Travail d'équipe"
+        ],
+        "type": "work"
+      },
+      {
+        "title": "Licence en Développement Web",
+        "organization": "HEI Madagascar (Haute École d'Informatique)",
+        "period": "2023 - 2026",
+        "description": "Formation approfondie en développement web et logiciel, algorithmique, bases de données et systèmes d'information.",
+        "highlights": [
+          "Développement Web",
+          "Algorithmique",
+          "Réseaux",
+          "Bases de données"
+        ],
+        "type": "education"
+      },
+      {
+        "title": "Baccalauréat Scientifique (S)",
         "organization": "Lycée Ambohimanarina",
-        "period": "2021-2022",
+        "period": "2021 - 2022",
         "description": "Diplôme de fin d'études secondaires, série scientifique, axé sur les mathématiques et la logique.",
-        "highlights": ["Logique", "Mathématiques", "Physique"]
+        "highlights": [
+          "Logique",
+          "Mathématiques",
+          "Physique"
+        ],
+        "type": "education"
       }
     ]
   },
   "profile": {
-    "role": "Développeur Fullstack",
+    "role": "Web & Mobile · Entrepreneur",
     "availabilityPrefix": "Actuellement ouvert aux",
     "availabilityHighlight": "nouvelles opportunités professionnelles",
     "hireMe": "Recrutez-moi",
-    "bio": "Passionné par le développement d'applications web & mobile performantes. Basé à Antananarivo."
+    "bio": "Développeur Full-Stack Web & Mobile et jeune entrepreneur basé à Antananarivo, fondateur de NET Service."
   },
   "phylosophy": {
     "quote": "Le secret du changement, c'est de concentrer toute votre énergie non pas à lutter contre le passé, mais à construire le futur.",
@@ -216,7 +268,7 @@
     "note": "Inspiration de mon architecture technique"
   },
   "footer": {
-    "bio": "Développeur full-stack spécialisé dans la création d'interfaces haut de gamme et d'architectures scalables. Basé à Madagascar, disponible partout.",
+    "bio": "Développeur Full-Stack Web & Mobile et jeune entrepreneur, fondateur de NET Service. Spécialisé dans la création d'interfaces modernes et d'architectures robustes à Madagascar.",
     "menu": "Menu",
     "contactDirect": "Contact direct",
     "sendMail": "Envoyez-moi un mail",
