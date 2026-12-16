@@ -605,7 +605,7 @@ const ProjectsSection = () => {
       id="projects"
       className="py-24 bg-slate-50 dark:bg-[#020617] transition-colors duration-500"
     >
-      <div className="container mx-auto px-4 md:px-6" style={{ fontFamily: '"Quicksand", "Segoe UI", sans-serif' }}>
+      <div className="container mx-auto px-4 md:px-6">
 
         {/* Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-14 gap-8">
@@ -614,7 +614,7 @@ const ProjectsSection = () => {
               <FolderCode size={12} strokeWidth={2.5} />
               <span>{t("badge")}</span>
             </div>
-            <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 dark:text-white" style={{ fontFamily: '"Quicksand", "Segoe UI", sans-serif' }}>
+            <h2 className="text-4xl md:text-5xl font-black tracking-tight text-slate-900 dark:text-white">
               {t("title")}{" "}
               <span className="text-cyan-500">{t("subtitle")}</span>
             </h2>
