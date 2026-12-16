@@ -1,39 +1,54 @@
-# 🚀 Portfolio Personnel | Ranto
+# Portfolio Personnel | RAFALIMANANA Ranto Handraina
 
-Bienvenue sur le dépôt de mon portfolio professionnel. Une plateforme web moderne, performante et entièrement responsive conçue pour présenter mes projets, mes compétences et mon parcours de développeur.
+Bienvenue sur le dépôt de mon portfolio professionnel. Une plateforme web moderne, bilingue (FR / EN) et responsive conçue pour présenter mes projets web et mobile, mes expériences et mon CV.
 
-> **Lien déployé :** [ranto.is-a.dev](https://ranto.is-a.dev/)
+> **Site déployé :** [ranto.is-a.dev](https://ranto.is-a.dev/)
 
 ---
 
-## 🛠 Tech Stack
+## 🛠 Stack technique
 
-Le projet est bâti avec les dernières technologies du web pour garantir vitesse et maintenabilité :
-
-* **Framework :** [Next.js 14+](https://nextjs.org/) (App Router)
+* **Framework :** [Next.js 15](https://nextjs.org/) (App Router) & [React 19](https://react.dev/)
 * **Langage :** [TypeScript](https://www.typescriptlang.org/)
-* **Styling :** [Tailwind CSS](https://tailwindcss.com/)
+* **Styling & Police :** [Tailwind CSS v4](https://tailwindcss.com/) & Quicksand (`next/font/google`)
+* **Internationalisation :** [next-intl](https://next-intl.dev/) (Français / Anglais)
 * **Animations :** [Framer Motion](https://www.framer.com/motion/)
-* **Authentification :** [Clerk](https://clerk.com/) (pour la sécurisation du formulaire de contact)
 * **Composants UI :** [Shadcn/ui](https://ui.shadcn.com/) & [Lucide React](https://lucide.dev/)
-* **Envoi d'emails :** [EmailJS](https://www.emailjs.com/)
+* **Contact & Sécurité :** [EmailJS](https://www.emailjs.com/), [reCAPTCHA](https://www.google.com/recaptcha/) & [Clerk](https://clerk.com/)
 
 ---
 
 ## ✨ Fonctionnalités clés
 
-* **Dark Mode & Light Mode :** Interface adaptative pour un confort visuel optimal.
-* **Formulaire de Contact Sécurisé :** Intégration de Clerk pour l'authentification et ReCAPTCHA pour éviter les spams.
-* **Timeline Interactive :** Visualisation fluide du parcours académique et professionnel.
-* **Performance :** Optimisation SEO et score Lighthouse élevé grâce à l'architecture Next.js.
-* **Responsive Design :** Expérience utilisateur fluide sur mobile, tablette et desktop.
+* **Bilingue (FR / EN) :** Changement de langue dynamique avec routage localisé via `next-intl`.
+* **Dark Mode & Light Mode :** Interface adaptative avec bascule de thème via `next-themes`.
+* **Projets Web & Mobile :** Mise en avant de **NET Service** (web & mobile avec aperçu interactif), **Fidio**, **Assistant IA (HIU 2025)**, **Tapakila**, **Skanova**, **Cycle-nao**, **Genereo** et **Analyse Météo ETL**.
+* **Timeline Expériences & Formation :** Parcours professionnel, entrepreneurial et académique aligné avec le CV.
+* **Formulaire de Contact :** Validation Zod, protection reCAPTCHA et envoi via EmailJS.
+* **Page CV dédiée :** Consultation et téléchargement du CV au format PDF.
+
+---
+
+## 🚀 Lancer le projet en local
+
+```bash
+npm install
+npm run dev
+```
+
+Commandes utiles :
+
+```bash
+npm run lint
+npm run build
+```
 
 ---
 
 ## 👨‍💻 À propos de moi
 
-Je suis *RAFALIMANANA Ranto Handraina**, étudiant en Licence d'Informatique à **HEI**. Passionné par le développement Full-Stack, j'aime transformer des idées complexes en interfaces simples mais élégantes.
+Je suis **RAFALIMANANA Ranto Handraina**, développeur Full-Stack Web & Mobile et jeune entrepreneur (**fondateur de NET Service**), en **Licence en Développement Web à HEI Madagascar**, ancien stagiaire Front-End chez **Eray Digital** et lauréat du **Prix Coup de Cœur HIU 2025** (Front-End).
 
 ---
 
-**Développé avec ❤️ par Ranto**
+**Développé par RAFALIMANANA Ranto Handraina**

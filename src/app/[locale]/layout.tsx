@@ -1,5 +1,13 @@
 import type { Metadata } from "next";
+import { Quicksand } from "next/font/google";
 import "../globals.css";
+
+const quicksand = Quicksand({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-quicksand",
+  display: "swap",
+});
 import { ThemeProvider } from "@/components/theme-provider";
 import CustomCursor from "@/components/Custom-cursor";
 import { ClerkProvider } from "@clerk/nextjs";
@@ -170,14 +178,14 @@ export default async function RootLayout({
 
   return (
     <ClerkProvider>
-      <html lang={locale} suppressHydrationWarning>
+      <html lang={locale} className={quicksand.variable} suppressHydrationWarning>
         <head>
           <script
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
           />
         </head>
-        <body className="font-sans antialiased">
+        <body className={`${quicksand.className} font-sans antialiased`}>
           <NextIntlClientProvider messages={messages}>
             <ThemeProvider
               attribute="class"
