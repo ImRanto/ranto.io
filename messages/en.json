@@ -13,13 +13,13 @@
     "contact": "Contact"
   },
   "hero": {
-    "roleBadge": "Full-Stack Web & Mobile Developer",
+    "roleBadge": "Full-Stack Web & Mobile Developer · Young Entrepreneur",
     "frontendTitle": "Frontend",
     "frontendSubtitle": "React/Next.js",
     "backendTitle": "Backend",
     "backendSubtitle": "Java/Spring Boot",
     "greetingPrefix": "Hello, I'm",
-    "subtitle": "I build performant and elegant web & mobile products, from design to backend architecture.",
+    "subtitle": "Founder of NET Service, I build performant and elegant web & mobile products, from design to backend architecture.",
     "viewProjects": "View projects",
     "downloadCV": "My CV"
   },
@@ -28,7 +28,7 @@
     "titlePre": "Passionate about",
     "titleHighlight": "Code",
     "titleSuffix": "& Design.",
-    "bio": "Full-Stack developer turning complex problems into intuitive interfaces. I aim to build exceptional products.",
+    "bio": "Full-Stack Web & Mobile Developer and young entrepreneur (founder of NET Service), turning complex problems into practical and intuitive digital products.",
     "statsProjects": "Completed projects",
     "skills": [
       {
@@ -100,7 +100,7 @@
     "items": {
       "ia": {
         "title": "AI Assistant (HIU Hackathon)",
-        "description": "HIU 2025 winner. Intelligent agent optimizing job search and task automation via OpenAI."
+        "description": "HIU 2025 Coup de Cœur Award (Front-End). AI-powered solution optimizing job search and task automation via OpenAI."
       },
       "tapakila": {
         "title": "Tapakila – Ticketing",
@@ -149,7 +149,7 @@
       },
       "netservice": {
         "title": "NET Service",
-        "description": "Mobile platform for managing printing services in Madagascar",
+        "description": "Founder & Full-Stack Developer. Web and mobile printing and delivery platform in Madagascar integrating Mobile Money payments.",
         "subtitle": "Printing services management",
         "features": {
           "dashboard": {
@@ -185,30 +185,82 @@
   "experience": {
     "small": "My Background",
     "title": "Experience & Education",
-    "intro": "An overview of my academic growth and key steps shaping my technical expertise today.",
+    "intro": "An overview of my professional, entrepreneurial, and academic journey shaping my web and mobile development expertise.",
     "items": [
       {
-        "title": "Bachelor's in Computer Science",
-        "organization": "HEI (Haute École d'Informatique)",
-        "period": "2023 - 2026",
-        "description": "In-depth training in software development, algorithms, databases, and information systems.",
-        "highlights": ["Algorithms", "Networking", "Programming", "Databases"]
+        "title": "Founder & Full-Stack Web & Mobile Developer",
+        "organization": "NET Service",
+        "period": "2026",
+        "description": "Created a web and mobile printing and delivery platform featuring JWT authentication, automated PDF analysis, dynamic pricing, Mobile Money payments, order management, and an admin dashboard.",
+        "highlights": [
+          "React Native",
+          "Next.js",
+          "Node.js",
+          "PostgreSQL",
+          "Mobile Money"
+        ],
+        "type": "work"
       },
       {
-        "title": "Scientific Baccalaureate",
+        "title": "Front-End Web Developer Intern",
+        "organization": "Eray Digital",
+        "period": "2026 · 5 months",
+        "description": "Development and integration of UI/UX interfaces using React, Vite, and Tailwind CSS, REST API integration, reusable component design, and team collaboration on web solutions.",
+        "highlights": [
+          "React",
+          "Vite",
+          "Tailwind CSS",
+          "REST API",
+          "UI/UX"
+        ],
+        "type": "work"
+      },
+      {
+        "title": "Front-End Participant — Coup de Cœur Award 2025",
+        "organization": "Inter-University Hackathon (HIU)",
+        "period": "2025",
+        "description": "Team development of an innovative AI-powered digital solution from ideation to pitching before a professional jury, collaborating across developers and designers under tight deadlines.",
+        "highlights": [
+          "Front-End",
+          "Coup de Cœur 2025",
+          "AI",
+          "Teamwork"
+        ],
+        "type": "work"
+      },
+      {
+        "title": "Bachelor's in Web Development",
+        "organization": "HEI Madagascar (Haute École d'Informatique)",
+        "period": "2023 - 2026",
+        "description": "In-depth training in web and software development, algorithms, databases, and information systems.",
+        "highlights": [
+          "Web Development",
+          "Algorithms",
+          "Networking",
+          "Databases"
+        ],
+        "type": "education"
+      },
+      {
+        "title": "Scientific Baccalaureate (S)",
         "organization": "Lycée Ambohimanarina",
-        "period": "2021-2022",
+        "period": "2021 - 2022",
         "description": "High school diploma, scientific stream, focused on mathematics and logic.",
-        "highlights": ["Logic", "Mathematics", "Physics"]
+        "highlights": [
+          "Logic",
+          "Mathematics",
+          "Physics"
+        ],
+        "type": "education"
       }
     ]
   },
   "profile": {
-    "role": "Fullstack Developer",
+    "role": "Web & Mobile · Entrepreneur",
     "availabilityPrefix": "Currently open for",
     "availabilityHighlight": "internships or new professional opportunities",
     "hireMe": "Hire me",
-    "bio": "Passionate about building high-performance web & mobile applications. Based in Antananarivo."
+    "bio": "Full-Stack Web & Mobile Developer and young entrepreneur based in Antananarivo, founder of NET Service."
   },
   "phylosophy": {
     "quote": "The secret of change is to focus all your energy not on fighting the old, but on building the new.",
@@ -216,7 +268,7 @@
     "note": "Inspiration for my technical architecture"
   },
   "footer": {
-    "bio": "Full-stack developer specialized in creating high-end interfaces and scalable architectures. Based in Madagascar, available everywhere.",
+    "bio": "Full-Stack Web & Mobile Developer and young entrepreneur, founder of NET Service. Specialized in modern interfaces and robust architectures in Madagascar.",
     "menu": "Menu",
     "contactDirect": "Direct contact",
     "sendMail": "Send me an email",

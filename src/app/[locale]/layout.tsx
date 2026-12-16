@@ -21,8 +21,8 @@ export async function generateMetadata({
     ? "RAFALIMANANA Ranto H. | Développeur Full-Stack Web & Mobile"
     : "RAFALIMANANA Ranto H. | Full-Stack Web & Mobile Developer";
   const description = isFr
-    ? "Portfolio de RAFALIMANANA Ranto Handraina, Développeur Full-Stack Web & Mobile (Next.js, Spring Boot) à Antananarivo. Projets, CV et contact."
-    : "Portfolio of RAFALIMANANA Ranto Handraina, Full-Stack Web & Mobile Developer (Next.js, Spring Boot) based in Antananarivo. Projects, CV and contact.";
+    ? "Portfolio de RAFALIMANANA Ranto Handraina, Développeur Full-Stack Web & Mobile et jeune entrepreneur (fondateur de NET Service) à Antananarivo. Projets, CV et contact."
+    : "Portfolio of RAFALIMANANA Ranto Handraina, Full-Stack Web & Mobile Developer and young entrepreneur (founder of NET Service) based in Antananarivo. Projects, CV and contact.";
 
   return {
     metadataBase: new URL(baseUrl),
@@ -112,8 +112,8 @@ export default async function RootLayout({
         "@id": "https://ranto.is-a.dev/#person",
         "name": "RAFALIMANANA Ranto Handraina",
         "alternateName": ["RAFALIMANANA Ranto H.", "Ranto Handraina"],
-        "jobTitle": "Développeur Full-Stack Web & Mobile",
-        "description": "Développeur Full-Stack Web & Mobile spécialisé en React, Next.js, Java Spring Boot, TypeScript et PostgreSQL.",
+        "jobTitle": "Développeur Full-Stack Web & Mobile · Fondateur de NET Service",
+        "description": "Développeur Full-Stack Web & Mobile et jeune entrepreneur (fondateur de NET Service), spécialisé en React, React Native, Next.js, Node.js, Java Spring Boot et PostgreSQL.",
         "url": "https://ranto.is-a.dev",
         "image": "https://ranto.is-a.dev/ranto.jpg",
         "email": "mailto:hei.ranto.2@gmail.com",
