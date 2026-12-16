@@ -149,24 +149,24 @@
       },
       "netservice": {
         "title": "NET Service",
-        "description": "Founder & Full-Stack Developer. Web and mobile printing and delivery platform in Madagascar integrating Mobile Money payments.",
-        "subtitle": "Printing services management",
+        "description": "Web and mobile printing and delivery platform in Madagascar. Built end-to-end with JWT authentication, automated PDF analysis, dynamic pricing, and Mobile Money payments.",
+        "subtitle": "Founder & Full-Stack Web & Mobile Developer",
         "features": {
           "dashboard": {
-            "label": "Central Dashboard",
-            "sub": "Real-time activity tracking"
+            "label": "JWT Authentication",
+            "sub": "Secure user accounts & REST API"
           },
           "services": {
-            "label": "Service Management",
-            "sub": "Orders, payments and tracking"
+            "label": "Automated PDF Analysis",
+            "sub": "Auto parsing & dynamic pricing"
           },
           "analytics": {
-            "label": "Order Tracking",
-            "sub": "Print status and customer updates"
+            "label": "Mobile Money Payment",
+            "sub": "Integrated local mobile payments"
           },
           "followup": {
-            "label": "Customer Support",
-            "sub": "Fast follow-up and request handling"
+            "label": "Orders & Admin Panel",
+            "sub": "Real-time tracking & management"
           }
         },
         "screens": {
@@ -180,7 +180,8 @@
         "title": "Genereo",
         "description": "A modern, customizable, fast, and 100% private QR code generator."
       }
-    }
+    },
+    "webMobileFounderBadge": "Web & Mobile · Founder"
   },
   "experience": {
     "small": "My Background",
