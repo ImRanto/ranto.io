@@ -351,7 +351,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
       </div>
 
       {/* RIGHT – Phone showcase */}
-      <div className={`relative flex items-center justify-center lg:w-[48%] min-h-[500px] overflow-hidden bg-gradient-to-br ${accent.gradient}`}>
+      <div className={`relative flex flex-col items-center justify-center lg:w-[48%] px-6 pt-20 pb-8 min-h-[580px] overflow-hidden bg-gradient-to-br ${accent.gradient}`}>
 
         {/* Geometric rings */}
         <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-[0.08]">
@@ -362,15 +362,15 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
         </div>
 
         {/* Screen label selector */}
-        <div className="absolute top-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1 bg-black/20 backdrop-blur-sm rounded-full px-2 py-1.5">
+        <div className="absolute top-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1 border border-white/15 bg-black/25 backdrop-blur-md rounded-full px-2 py-1.5 shadow-lg max-w-[92%] overflow-x-auto">
           {screenLabels.map((label, i) => (
             <button
               key={i}
               onClick={() => setActiveScreen(i)}
-              className={`px-3 py-1 rounded-full text-[10px] font-bold tracking-wide transition-all duration-200 ${
+              className={`whitespace-nowrap px-3 py-1 rounded-full text-[10px] font-bold tracking-wide transition-all duration-200 ${
                 activeScreen === i
                   ? accent.selector
-                  : "text-white/70 hover:text-white"
+                  : "text-white/75 hover:text-white"
               }`}
             >
               {label}
@@ -379,20 +379,20 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
         </div>
 
         {/* Phone + controls */}
-        <div className="relative z-10 mt-6 flex flex-col items-center">
-          {/* Phone shell */}
-          <div className="relative w-[210px] h-[420px] rounded-[3rem] bg-slate-900 shadow-2xl shadow-black/50 ring-1 ring-white/10 overflow-hidden">
-            {/* Dynamic island */}
-            <div className="absolute top-3 left-1/2 -translate-x-1/2 w-24 h-5 rounded-full bg-black z-30" />
+        <div className="relative z-10 flex flex-col items-center">
+          {/* Phone shell (metallic chassis + proportional bezel, no overflow-hidden so side buttons show) */}
+          <div className="relative w-[228px] sm:w-[244px] rounded-[2.5rem] p-[9px] bg-gradient-to-b from-slate-700 via-[#0d1117] to-slate-800 shadow-[0_28px_60px_-15px_rgba(0,0,0,0.65)] ring-1 ring-white/25">
+            {/* Subtle top earpiece speaker embedded in bezel (never overlaps screenshot) */}
+            <div className="absolute top-[4px] left-1/2 -translate-x-1/2 w-10 h-[3px] rounded-full bg-slate-600/80 z-30" />
 
-            {/* Screen area */}
-            <div className="absolute inset-[3px] rounded-[2.7rem] overflow-hidden bg-white">
+            {/* Screen area (exact 9:19.5 smartphone aspect ratio with concentric corners) */}
+            <div className="relative aspect-[9/19.5] w-full rounded-[1.95rem] overflow-hidden bg-slate-950 ring-1 ring-black/60">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activeScreen}
-                  initial={{ opacity: 0, x: 20 }}
+                  initial={{ opacity: 0, x: 18 }}
                   animate={{ opacity: 1, x: 0 }}
-                  exit={{ opacity: 0, x: -20 }}
+                  exit={{ opacity: 0, x: -18 }}
                   transition={{ duration: 0.22, ease: "easeInOut" }}
                   className="absolute inset-0"
                 >
@@ -401,6 +401,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
                       src={screens[activeScreen]}
                       alt={`Capture d'écran ${screenLabels[activeScreen]} - Application Mobile ${t(project.titleKey)} (RAFALIMANANA Ranto H.)`}
                       fill
+                      sizes="(max-width: 640px) 220px, 240px"
                       className="object-cover object-top"
                     />
                   ) : (
@@ -423,19 +424,24 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
                   )}
                 </motion.div>
               </AnimatePresence>
+
+              {/* Subtle glass sheen */}
+              <div className="pointer-events-none absolute inset-0 z-20 bg-gradient-to-tr from-transparent via-white/[0.03] to-white/[0.12]" />
             </div>
 
-            {/* Physical buttons */}
-            <div className="absolute right-[-3px] top-[90px] w-[3px] h-10 bg-slate-700 rounded-l-sm" />
-            <div className="absolute left-[-3px] top-[80px] w-[3px] h-7 bg-slate-700 rounded-r-sm" />
-            <div className="absolute left-[-3px] top-[115px] w-[3px] h-7 bg-slate-700 rounded-r-sm" />
+            {/* Physical side buttons */}
+            <div className="absolute -right-[3px] top-[115px] w-[3px] h-12 bg-gradient-to-b from-slate-500 to-slate-700 rounded-r-sm" />
+            <div className="absolute -left-[3px] top-[76px] w-[3px] h-5 bg-gradient-to-b from-slate-500 to-slate-700 rounded-l-sm" />
+            <div className="absolute -left-[3px] top-[106px] w-[3px] h-9 bg-gradient-to-b from-slate-500 to-slate-700 rounded-l-sm" />
+            <div className="absolute -left-[3px] top-[150px] w-[3px] h-9 bg-gradient-to-b from-slate-500 to-slate-700 rounded-l-sm" />
           </div>
 
           {/* Arrow nav + dot indicators */}
-          <div className="flex items-center gap-4 mt-5">
+          <div className="flex items-center gap-4 mt-6">
             <button
               onClick={prev}
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white hover:bg-white/25 transition-colors"
+              aria-label="Previous screen"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 border border-white/15 text-white hover:bg-white/25 transition-colors"
             >
               <ChevronLeft size={16} strokeWidth={2.5} />
             </button>
@@ -445,6 +451,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
                 <button
                   key={i}
                   onClick={() => setActiveScreen(i)}
+                  aria-label={screenLabels[i]}
                   className={`rounded-full transition-all duration-300 ${
                     activeScreen === i
                       ? "w-5 h-2 bg-white"
@@ -456,7 +463,8 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
 
             <button
               onClick={next}
-              className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 text-white hover:bg-white/25 transition-colors"
+              aria-label="Next screen"
+              className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 border border-white/15 text-white hover:bg-white/25 transition-colors"
             >
               <ChevronRight size={16} strokeWidth={2.5} />
             </button>
