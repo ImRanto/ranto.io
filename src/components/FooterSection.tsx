@@ -34,6 +34,7 @@ const Footer = () => {
     { name: tNav("home"), href: "/#hero" },
     { name: tNav("about"), href: "/#about" },
     { name: tNav("projects"), href: "/#projects" },
+    { name: tNav("experience"), href: "/#experience" },
     { name: tNav("contact"), href: "/#contact" },
   ];
 
