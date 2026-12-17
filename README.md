@@ -24,7 +24,11 @@ Bienvenue sur le dépôt de mon portfolio professionnel. Une plateforme web mode
 * **Dark Mode & Light Mode :** Interface adaptative avec bascule de thème via `next-themes`.
 * **Projets Web & Mobile :** Mise en avant de **NET Service** (web & mobile avec aperçu interactif), **Fidio**, **Assistant IA (HIU 2025)**, **Tapakila**, **Skanova**, **Cycle-nao**, **Genereo** et **Analyse Météo ETL**.
 * **Timeline Expériences & Formation :** Parcours professionnel, entrepreneurial et académique aligné avec le CV.
-* **Formulaire de Contact :** Validation Zod, protection reCAPTCHA et envoi via EmailJS.
+* **Formulaire de Contact Sécurisé :**
+  * Authentification préalable requise via **Clerk** avant l'envoi.
+  * Validation stricte des champs côté client avec **Zod** (`name`, `email`, `message`).
+  * Vérification anti-bot via **Google reCAPTCHA** transmis à **EmailJS** (`g-recaptcha-response`).
+  * Limitation anti-spam côté client (**2 messages maximum toutes les 24 h**).
 * **Page CV dédiée :** Consultation et téléchargement du CV au format PDF.
 
 ---
