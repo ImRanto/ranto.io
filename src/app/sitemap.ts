@@ -3,7 +3,7 @@ import { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://ranto.is-a.dev";
   const locales = ["fr", "en"];
-  const pages = ["", "/cv"];
+  const pages = [""];
 
   const routes: MetadataRoute.Sitemap = [];
 
@@ -12,8 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       routes.push({
         url: `${baseUrl}/${locale}${page}`,
         lastModified: new Date(),
-        changeFrequency: page === "" ? "weekly" : "monthly",
-        priority: page === "" ? 1.0 : 0.8,
+        changeFrequency: "weekly",
+        priority: 1.0,
         alternates: {
           languages: {
             fr: `${baseUrl}/fr${page}`,
