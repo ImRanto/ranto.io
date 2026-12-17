@@ -106,14 +106,10 @@ const HeroSection = () => {
             initial="hidden"
             animate="show"
           >
-            {/* Availability / role badge */}
+            {/* Role badge */}
             <motion.div variants={item} className="flex justify-center lg:justify-start">
-              <div className="inline-flex items-center gap-2.5 rounded-full border border-slate-200/80 dark:border-white/10 bg-white/70 dark:bg-white/[0.04] backdrop-blur-md px-4 py-2 shadow-sm">
-                <span className="relative flex h-2 w-2">
-                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" />
-                  <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
-                </span>
-                <span className="text-xs font-semibold tracking-wide text-slate-700 dark:text-slate-200">
+              <div className="inline-flex items-center rounded-full border border-slate-200/80 dark:border-white/10 bg-white/70 dark:bg-white/[0.04] backdrop-blur-md px-4 py-2 shadow-sm">
+                <span className="text-center text-xs font-semibold tracking-wide text-slate-700 dark:text-slate-200">
                   {t("roleBadge")}
                 </span>
               </div>
