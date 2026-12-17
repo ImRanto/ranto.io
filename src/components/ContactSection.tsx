@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef, useState, useEffect } from "react";
+import React, { useRef, useState, useEffect, useMemo } from "react";
 import emailjs from "@emailjs/browser";
 import { AnimatePresence, motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -39,22 +39,25 @@ import {
 } from "@clerk/nextjs";
 import { useTranslations } from "next-intl";
 
-const formSchema = z.object({
-  name: z.string().min(2, {
-    message: "Le nom doit contenir au moins 2 caractères.",
-  }),
-  email: z
-    .string()
-    .email({ message: "Veuillez entrer une adresse email valide." }),
-  message: z
-    .string()
-    .min(10, { message: "Le message doit contenir au moins 10 caractères." })
-    .max(1000, { message: "Le message ne doit pas dépasser 1000 caractères." }),
-});
-
 const ContactSection = () => {
   const { user } = useUser();
   const t = useTranslations("contact");
+  const formSchema = useMemo(
+    () =>
+      z.object({
+        name: z.string().min(2, {
+          message: t("errors.nameMin"),
+        }),
+        email: z
+          .string()
+          .email({ message: t("errors.emailInvalid") }),
+        message: z
+          .string()
+          .min(10, { message: t("errors.messageMin") })
+          .max(1000, { message: t("errors.messageMax") }),
+      }),
+    [t]
+  );
   const [isSending, setIsSending] = useState(false);
   const [recaptchaToken, setRecaptchaToken] = useState<string | null>(null);
   const recaptchaRef = useRef<ReCAPTCHA>(null);
@@ -420,7 +423,8 @@ const ContactSection = () => {
                             <SignOutButton>
                               <button
                                 type="button"
-                                title="Déconnexion"
+                                title={t("signOut")}
+                                aria-label={t("signOut")}
                                 className="ml-2 p-1.5 text-slate-400 hover:text-red-500 transition-colors"
                               >
                                 <LogOut size={16} />

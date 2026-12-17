@@ -3,7 +3,8 @@
     "navigation": "Navigation",
     "follow": "Suivez-moi",
     "changeTheme": "Changer le thème",
-    "myVision": "Ma Vision"
+    "myVision": "Ma Vision",
+    "openMenu": "Ouvrir le menu"
   },
   "nav": {
     "home": "Accueil",
@@ -32,27 +33,27 @@
     "statsProjects": "Projets finis",
     "skills": [
       {
-        "title": "Frontend Development",
+        "title": "Développement Frontend",
         "description": "Interfaces pixel-perfect avec React et Next.js (Base HTML/CSS). Focus sur la performance et l'accessibilité."
       },
       {
-        "title": "Backend Systems",
+        "title": "Systèmes Backend",
         "description": "APIs REST en Node.js/Express et Java/Spring Boot avec authentification JWT et temps réel via WebSocket (NET Service, Tapakila, Fidio)."
       },
       {
-        "title": "Database",
+        "title": "Base de données",
         "description": "Modélisation et requêtes PostgreSQL pour la gestion des commandes, billets QR Code et scrutins, plus pipelines de données Airflow (Météo ETL)."
       },
       {
-        "title": "Core Languages",
+        "title": "Langages principaux",
         "description": "Développement typé avec TypeScript, combiné à la puissance de React et React Native."
       },
       {
-        "title": "Software Architecture",
+        "title": "Architecture logicielle",
         "description": "Applications web et mobile cross-platform (Next.js, React Native) intégrant analyse automatisée de PDF, paiement Mobile Money et tarification dynamique (NET Service)."
       },
       {
-        "title": "Creative Solutions",
+        "title": "Solutions créatives",
         "description": "Résolution de problèmes complexes avec une approche centrée utilisateur."
       }
     ]
@@ -80,6 +81,13 @@
       "namePlaceholder": "Votre nom...",
       "emailPlaceholder": "exemple@gmail.com",
       "messagePlaceholder": "Décrivez-moi votre besoin..."
+    },
+    "signOut": "Déconnexion",
+    "errors": {
+      "nameMin": "Le nom doit contenir au moins 2 caractères.",
+      "emailInvalid": "Veuillez entrer une adresse email valide.",
+      "messageMin": "Le message doit contenir au moins 10 caractères.",
+      "messageMax": "Le message ne doit pas dépasser 1000 caractères."
     }
   },
   "projects": {
@@ -181,7 +189,9 @@
         "description": "Un générateur de QR codes moderne, personnalisable, rapide et 100% privé."
       }
     },
-    "webMobileFounderBadge": "Web & Mobile · Fondateur"
+    "webMobileFounderBadge": "Web & Mobile · Fondateur",
+    "prevScreen": "Écran précédent",
+    "nextScreen": "Écran suivant"
   },
   "experience": {
     "small": "Mon Parcours",
@@ -261,7 +271,9 @@
     "availabilityPrefix": "Actuellement ouvert aux",
     "availabilityHighlight": "nouvelles opportunités professionnelles",
     "hireMe": "Recrutez-moi",
-    "bio": "Développeur Full-Stack Web & Mobile et jeune entrepreneur basé à Antananarivo, fondateur de NET Service."
+    "bio": "Développeur Full-Stack Web & Mobile et jeune entrepreneur basé à Antananarivo, fondateur de NET Service.",
+    "openPanel": "Ouvrir le panneau de profil",
+    "closePanel": "Fermer le panneau de profil"
   },
   "phylosophy": {
     "quote": "Le secret du changement, c'est de concentrer toute votre énergie non pas à lutter contre le passé, mais à construire le futur.",
@@ -288,5 +300,8 @@
     "title": "404 - Non trouvé",
     "description": "Oups! La page que vous recherchez n'existe pas.",
     "backHome": "Retourner à l'accueil"
+  },
+  "common": {
+    "backToTop": "Retour en haut"
   }
 }
