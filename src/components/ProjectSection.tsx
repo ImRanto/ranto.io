@@ -440,7 +440,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
           <div className="flex items-center gap-4 mt-6">
             <button
               onClick={prev}
-              aria-label="Previous screen"
+              aria-label={t("prevScreen")}
               className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 border border-white/15 text-white hover:bg-white/25 transition-colors"
             >
               <ChevronLeft size={16} strokeWidth={2.5} />
@@ -463,7 +463,7 @@ const MobileProjectCard = ({ project, t }: { project: Project; t: (key: string) 
 
             <button
               onClick={next}
-              aria-label="Next screen"
+              aria-label={t("nextScreen")}
               className="flex h-8 w-8 items-center justify-center rounded-full bg-white/15 border border-white/15 text-white hover:bg-white/25 transition-colors"
             >
               <ChevronRight size={16} strokeWidth={2.5} />

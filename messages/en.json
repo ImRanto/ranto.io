@@ -80,6 +80,13 @@
       "namePlaceholder": "Your name...",
       "emailPlaceholder": "example@gmail.com",
       "messagePlaceholder": "Describe your need..."
+    },
+    "signOut": "Sign out",
+    "errors": {
+      "nameMin": "Name must be at least 2 characters.",
+      "emailInvalid": "Please enter a valid email address.",
+      "messageMin": "Message must be at least 10 characters.",
+      "messageMax": "Message must not exceed 1000 characters."
     }
   },
   "projects": {
@@ -181,7 +188,9 @@
         "description": "A modern, customizable, fast, and 100% private QR code generator."
       }
     },
-    "webMobileFounderBadge": "Web & Mobile · Founder"
+    "webMobileFounderBadge": "Web & Mobile · Founder",
+    "prevScreen": "Previous screen",
+    "nextScreen": "Next screen"
   },
   "experience": {
     "small": "My Background",
@@ -288,5 +297,8 @@
     "title": "404 - Not Found",
     "description": "Oops! The page you are looking for does not exist.",
     "backHome": "Back to Home"
+  },
+  "common": {
+    "backToTop": "Back to top"
   }
 }
