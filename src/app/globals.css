@@ -119,10 +119,19 @@
   body,
   a,
   button,
-  input,
   .cl-rootBox,
   .cl-userButtonTrigger {
     cursor: none !important;
+  }
+
+  input,
+  textarea,
+  [contenteditable="true"] {
+    cursor: text !important;
+  }
+
+  select {
+    cursor: pointer !important;
   }
 }
 
@@ -131,6 +140,16 @@
     @apply border-border outline-ring/50;
     cursor: none;
     scroll-behavior: smooth;
+  }
+
+  input,
+  textarea,
+  [contenteditable="true"] {
+    cursor: text;
+  }
+
+  select {
+    cursor: pointer;
   }
 
   body {

@@ -23,6 +23,8 @@ const ProfilePopup = () => {
       {/* Bouton d'ouverture optimisé */}
       {!isOpen && (
         <motion.button
+          type="button"
+          aria-label={t("openPanel")}
           initial={{ x: 20, opacity: 0 }}
           animate={{ x: 0, opacity: 1 }}
           whileHover={{ x: -5 }}
@@ -47,6 +49,8 @@ const ProfilePopup = () => {
           >
             {/* Bouton Fermer */}
             <button
+              type="button"
+              aria-label={t("closePanel")}
               onClick={() => setIsOpen(false)}
               className="absolute top-5 right-6 text-slate-400 hover:text-cyan-500 transition-colors p-1"
             >
@@ -107,6 +111,7 @@ const ProfilePopup = () => {
                     rel="noopener noreferrer"
                     className="p-3 bg-white dark:bg-slate-800 rounded-2xl text-slate-600 dark:text-slate-300 hover:text-cyan-500 hover:shadow-lg transition-all border border-slate-100 dark:border-slate-700"
                     title={social.label}
+                    aria-label={social.label}
                   >
                     <social.icon size={20} />
                   </a>

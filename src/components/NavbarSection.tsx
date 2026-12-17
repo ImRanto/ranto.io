@@ -137,6 +137,7 @@ const Navbar = () => {
               <Button
                 variant="ghost"
                 size="icon"
+                aria-label={tNavbar("openMenu")}
                 className="md:hidden rounded-xl bg-slate-100/50 dark:bg-slate-800/50 hover:bg-cyan-500 hover:text-white transition-all"
               >
                 <Menu className="h-6 w-6" />
@@ -181,6 +182,9 @@ const Navbar = () => {
                     <a
                       key={social.label}
                       href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={social.label}
                       className="p-4 bg-slate-100 dark:bg-slate-900 rounded-2xl text-slate-600 dark:text-slate-400 hover:bg-cyan-500 hover:text-white hover:-translate-y-2 transition-all duration-300"
                     >
                       {social.icon}

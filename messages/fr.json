@@ -3,7 +3,8 @@
     "navigation": "Navigation",
     "follow": "Suivez-moi",
     "changeTheme": "Changer le thème",
-    "myVision": "Ma Vision"
+    "myVision": "Ma Vision",
+    "openMenu": "Ouvrir le menu"
   },
   "nav": {
     "home": "Accueil",
@@ -270,7 +271,9 @@
     "availabilityPrefix": "Actuellement ouvert aux",
     "availabilityHighlight": "nouvelles opportunités professionnelles",
     "hireMe": "Recrutez-moi",
-    "bio": "Développeur Full-Stack Web & Mobile et jeune entrepreneur basé à Antananarivo, fondateur de NET Service."
+    "bio": "Développeur Full-Stack Web & Mobile et jeune entrepreneur basé à Antananarivo, fondateur de NET Service.",
+    "openPanel": "Ouvrir le panneau de profil",
+    "closePanel": "Fermer le panneau de profil"
   },
   "phylosophy": {
     "quote": "Le secret du changement, c'est de concentrer toute votre énergie non pas à lutter contre le passé, mais à construire le futur.",
