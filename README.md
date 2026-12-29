@@ -22,7 +22,7 @@ Bienvenue sur le dépôt de mon portfolio professionnel. Une plateforme web mode
 
 * **Bilingue (FR / EN) :** Changement de langue dynamique avec routage localisé via `next-intl`.
 * **Dark Mode & Light Mode :** Interface adaptative avec bascule de thème via `next-themes`.
-* **Projets Web & Mobile :** Mise en avant de **NET Service** (web & mobile avec aperçu interactif), **Fidio**, **Assistant IA (HIU 2025)**, **Tapakila**, **Skanova**, **Cycle-nao**, **Genereo** et **Analyse Météo ETL**.
+* **Projets Web & Mobile :** Mise en avant de **NET Service** (web & mobile avec aperçu interactif), **Fidio**, **Assistant IA (HIU 2025)**, **Tapakila**, **Skanova**, **Genereo** et **Analyse Météo ETL**.
 * **Timeline Expériences & Formation :** Parcours professionnel, entrepreneurial et académique aligné avec le CV.
 * **Formulaire de Contact Sécurisé :**
   * Authentification préalable requise via **Clerk** avant l'envoi.

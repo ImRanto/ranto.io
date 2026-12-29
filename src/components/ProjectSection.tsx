@@ -88,18 +88,8 @@ const projects: Project[] = [
     liveUrl: "#",
     githubUrl: "https://github.com/ImRanto/meteo_project",
   },
-  {
-    id: 5,
-    titleKey: "items.cycleflow.title",
-    descriptionKey: "items.cycleflow.description",
-    image: "/projects/cycle-nao.webp",
-    tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    category: "frontend",
-    liveUrl: "https://cycle-nao.vercel.app/",
-    githubUrl: "https://github.com/ImRanto/cycle-nao",
-  },
     {
-    id: 7,
+    id: 5,
     titleKey: "items.skanova.title",
     descriptionKey: "items.skanova.description",
     image: "/projects/skanova.webp",
@@ -109,7 +99,7 @@ const projects: Project[] = [
     githubUrl: "https://github.com/ImRanto/Skanova-web",
   },
   {
-    id: 9,
+    id: 6,
     titleKey: "items.fidio.title",
     descriptionKey: "items.fidio.description",
     image: "/projects/fidio-1.webp",
@@ -126,7 +116,7 @@ const projects: Project[] = [
     ],
   },
   {
-    id: 10,
+    id: 7,
     titleKey: "items.genereo.title",
     descriptionKey: "items.genereo.description",
     image: "/projects/genereo.webp",

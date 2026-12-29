@@ -118,10 +118,6 @@
         "title": "ETL Weather Analysis",
         "description": "Automated data pipeline with Airflow for processing and visualizing climate metrics."
       },
-      "cycleflow": {
-        "title": "Cycle-nao – Cyclic Analysis",
-        "description": "Modern and intuitive web application allowing users to track and predict their menstrual cycle with precision."
-      },
       "skanova": {
         "title": "Skanova - Scan to Recharge",
         "description": "Scan your Yas, Orange, or Airtel top-up card and recharge in one click."
